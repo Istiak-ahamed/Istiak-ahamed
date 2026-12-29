@@ -1,70 +1,123 @@
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img alt="Istiak Ahamed — Founder at Kinetix building Rust Windows utilities, local-first AI infrastructure, and high-performance web systems" src="./assets/hero-dark.svg" width="100%">
+  </picture>
 
 # Istiak Ahamed
-### **Founder & Lead Architect @ [Kinetix](https://kinetix.software) · Founder @ [Pixenox](https://istiakahamed.com) · Former COO @ RTB Esports**
-*Bridging Low-Latency Web Architecture, WordPress Core Engineering & High-End Visual Systems.*
 
-[**Explore Kinetix**](https://kinetix.software) · [**LinkedIn**](https://www.linkedin.com/in/nifi-istiak/) · [**Arcane TopUp**](https://arcanetopup.com/) · [**Contact Me**](mailto:pixenox.fx@gmail.com)
+**Founder at [Kinetix Software](https://kinetix.software) · Systems, AI Infrastructure & High-Performance Web**
 
-```text
-[● PRODUCTION STATUS: DEPLOYING KINETIX ENTERPRISE ECOSYSTEMS · SELECT Q4 SPRINTS OPEN]
-Core Domains: High-Performance WordPress · Static Edge Architecture · Broadcast Visuals
-```
+*Prioritizing quality over quantity — building low-latency Rust utilities, local-first developer tools, and fast static web architectures.*
+
+[**Portfolio**](https://istiakahamed.com) · [**Kinetix Software**](https://kinetix.software) · [**LinkedIn**](https://www.linkedin.com/in/nifi-istiak/) · [**Arcane TopUp**](https://arcanetopup.com) · [**Email**](mailto:istiak.borsho@gmail.com)
 
 </div>
 
----
+<br>
 
-## 👨‍💻 Executive Summary
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-about-light.svg">
+  <img alt="01 About — Engineering focus and background of Istiak Ahamed" src="./assets/sec-about-dark.svg" width="100%">
+</picture>
 
-I am a technical founder, software systems architect, and creative director with over six years of production experience. I engineer ultra-fast static applications, dark-mode WordPress ecosystems, and high-throughput e-commerce infrastructures for directors, studios, and researchers across the **US, UK, and EU**.
+I am a technical founder and software engineer focused on fast, lean, local-first software — from **Rust and Win32 desktop utilities** on Windows 11 to **TypeScript LLM gateways**, **Astro static sites**, and **open-source systems reliability fixes**.
 
-By pairing modern frontend edge performance (**Astro, Tailwind CSS, 100/100 Core Web Vitals**) with custom backend engineering (**Python, WordPress Internals, Supabase, REST APIs**), I build zero-bloat digital products that rank rapidly and scale under real-time load.
+- **Desktop & Systems Engineering:** Native Windows 11 tooling in **Rust** (`win32`, DirectComposition, Acrylic/glassmorphism, resource-handle safety, and sub-millisecond interaction latency).
+- **Local-First AI & Developer Tooling:** Multi-provider LLM routing, encrypted credential storage, CLI/SDK ergonomics, and auto-validated **MCP / A2A agent directories**.
+- **High-Performance Web & Publishing:** Static-first **Astro**, Tailwind CSS, Cloudflare Workers, Vercel Edge, custom WordPress/PHP internals, technical SEO, Schema.org JSON-LD, and IndexNow.
+- **Studio & Operations:** Founder of **[Kinetix](https://kinetix.software)** and former COO at RTB Esports (live broadcast systems and automation).
 
-- 🚀 **Flagship Software Studio:** Directing **[Kinetix](https://kinetix.software)** (`kinetix.software`) — engineering dark, high-performance WordPress themes, lightweight plugins, and Google Scholar-ready publishing architectures.
-- 🏢 **Agency Operations:** Leading **Pixenox**, delivering turnkey e-commerce systems, high-velocity architectural sprints, and brand visual identities.
-- ⚡ **Operational Track Record:** Former **Chief Operating Officer (COO) at RTB Esports** — directed live tournament broadcast switchers, motion packages, and multi-team logistics, reducing pre-broadcast prep time by 65%.
-- 🔬 **Scientific Research:** Researcher in small animal veterinary pharmacology (RP-HPLC drug stability analysis) and clinical edge AI informatics with preprints indexed on Google Scholar and ResearchGate.
-- 🛒 **Commercial Storefront:** Architected **[Arcane TopUp](https://arcanetopup.com)** — a high-volume digital asset storefront featuring automated multi-tier payment routing and zero-latency fulfillment.
+<br>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-projects-light.svg">
+  <img alt="02 Featured Work — Selected open-source and production repositories by Istiak Ahamed" src="./assets/sec-projects-dark.svg" width="100%">
+</picture>
 
-## 🧰 Technical Arsenal & Infrastructure
+### Systems, Desktop & AI Infrastructure
 
-| 🛠️ Web & Backend Architecture | 🎨 Creative Direction & Motion | 📊 Performance, SEO & Diagnostics |
+| Project | What It Is | Stack |
 | :--- | :--- | :--- |
-| • **Astro** • Semantic HTML5 • Tailwind CSS<br>• **WordPress & WooCommerce** (Custom Hooks / Core Internals)<br>• **Python** • FastAPI • Django • Automation<br>• **Supabase** • PostgreSQL • MySQL • REST APIs<br>• **Vercel Edge** • Cloudflare DNS • Linux Server Admin | • **UI/UX Systems** • Dark-Mode Design Hierarchy<br>• **Broadcast Motion Kits** (ProRes 4444 • WebM Alpha)<br>• **Adobe Creative Suite** (After Effects, Photoshop, Illustrator)<br>• **3D & Render Pipelines** (Blender • Cinema 4D)<br>• **Live Switcher Integration** (vMix Pro, OBS, ATEM) | • **Core Web Vitals** • 100/100 Lighthouse Optimization<br>• **Technical & Headless SEO** • Schema.org JSON-LD<br>• **IndexNow Protocol** • Dynamic Sitemaps & Edge Caching<br>• **Google Scholar** Highwire Press Meta Architecture<br>• **Git Workflows** • CI/CD Pipelines • GitHub Actions |
+| **[glassalt](https://github.com/Istiak-ahamed/glassalt)** | Tiny (~0.35 MB), sub-millisecond macOS-style Liquid Glass `Alt+Tab` window switcher for Windows 11 | Rust, Win32, DirectComposition |
+| **[CinnabarGate](https://github.com/Istiak-ahamed/CinnabarGate)** | Local-first OpenAI & Anthropic LLM gateway with 104 providers, smart routing, failover, AES-256-GCM key vault, SQLite analytics, Electron app, CLI & SDK | TypeScript, Electron, SQLite |
+| **[Cinnabar](https://github.com/Istiak-ahamed/Cinnabar)** | Free, local-first, zero-AI novel writing and worldbuilding app ([live site](https://cinnabar.istiakahamed.com)) | TypeScript, Tauri v2, Markdown |
+| **[awesome-agentic-stack](https://github.com/Istiak-ahamed/awesome-agentic-stack)** | Curated, auto-validated directory of MCP servers, A2A tools, AI agent frameworks, free LLM APIs, eval harnesses, and agent security ([browse directory](https://istiak-ahamed.github.io/awesome-agentic-stack/)) | Python, GitHub Pages |
 
----
+### Web Platforms & Open-Source Utilities
 
-## 🚀 Flagship Deployments & Production Case Studies
+| Project | What It Is | Stack |
+| :--- | :--- | :--- |
+| **[Kinetix Software](https://github.com/Istiak-ahamed/kinetix-software-site)** | Official static homepage and documentation hub for [kinetix.software](https://kinetix.software) | Astro, Vercel Edge |
+| **[istiakahamed.com](https://github.com/Istiak-ahamed/istiakahamed.com)** | Personal portfolio, technical essays, and headless Cockpit v2 publishing platform ([live site](https://istiakahamed.com)) | Astro 5, GSAP, Cloudflare Workers, PHP |
+| **[Arcane TopUp](https://github.com/Istiak-ahamed/ARCANETOPUP)** | Digital asset storefront and storefront frontend ([live site](https://arcanetopup.com)) | Astro, E-commerce |
+| **[obs-lua-broadcast-kit](https://github.com/Istiak-ahamed/obs-lua-broadcast-kit)** | Lightweight Lua scripting toolkit for live OBS broadcast workflows | Lua, OBS |
+| **Plugin & UI Toolkit** | [`astro-cite-box`](https://github.com/Istiak-ahamed/astro-cite-box) · [`obsidian-glass-tokens`](https://github.com/Istiak-ahamed/obsidian-glass-tokens) · [`strapi-plugin-indexnow`](https://github.com/Istiak-ahamed/strapi-plugin-indexnow) · [`ai-helper-that-uses-tools`](https://github.com/Istiak-ahamed/ai-helper-that-uses-tools) | Astro, CSS, JavaScript, Python |
 
-| Project | Domain / Scope | Architecture Stack | Status |
-|---|---|---|---|
-| **[Kinetix Software](https://kinetix.software)** | Dark, High-Performance WordPress Studio & Documentation Hub | Astro, Vercel Edge, Supabase, Tailwind CSS, IndexNow | `v3.5.0 LIVE` |
-| **[Arcane TopUp](https://arcanetopup.com)** | E-Commerce Storefront, Automated Order Routing & Payment Engine | WooCommerce Internals, PHP, Custom REST Gateways | `LIVE · PRODUCTION` |
-| **Apex Global Masters** | 14-Day Turnkey Arena Championship Broadcast Packaging & Lower Thirds | After Effects, Cinema 4D, vMix, WebM Alpha Channels | `SHIPPED · 240K PEAK` |
-| **BEXO Esports** | Complete Tier-1 Competitive Brand Identity & Motion System | 3D Logo Loops, Broadcast Stream Asset Kit | `SHIPPED · TIER-1` |
+<br>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-opensource-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-opensource-light.svg">
+  <img alt="03 Open Source — Rust and Windows 11 pull requests and community contributions" src="./assets/sec-opensource-dark.svg" width="100%">
+</picture>
 
-## 📜 Verified Credentials & Accreditations
+Active contributor to **[fursonek/smooth](https://github.com/fursonek/smooth)** — a Windows 11 taskbar, home panel, Start menu, and window switcher written in Rust — focusing on Win32 handle hygiene, crash/unwind safety, and correctness fixes.
 
-- 🎓 **WordPress Core Architecture** — Certified Advanced Internals & Custom Hook Engineering
-- 🐍 **Python & Backend Systems** — Verified API Engineering & Automation Workflows
-- 🐧 **Linux Server Administration** — Command-Line, Permissions & Production LEMP/LAMP Deployment
-- 💻 **Algorithm Design & Problem Solving** — HackerRank Verified Python Practitioner
-- 🔬 **Veterinary Clinical Sciences & Pharmacology** — Author of Peer-Reviewed Preprints (Indexed on Google Scholar / ResearchGate)
+### Merged & Accepted into `main`
 
----
+- **[#515](https://github.com/fursonek/smooth/pull/515)** *(merged)* — Fetch URLs without a path, and refuse an empty one.
+- **[#876](https://github.com/fursonek/smooth/pull/876)** *(accepted into `main` for 0.7.0)* — `fix(take)`: free `HGLOBAL` on `SetData` failure and reset drag state on unwind.
+- **[#878](https://github.com/fursonek/smooth/pull/878)** *(accepted into `main` for 0.7.0)* — `fix(guard)`: recover taskbar on early main exit and avoid settling over a new instance.
 
-## 🤝 Connect & Inquire
+### Active Open Pull Requests
 
-I collaborate with founders, creative directors, research labs, and high-growth ventures seeking bulletproof web architecture, custom WordPress ecosystems, and broadcast-grade visual systems.
+- **[#1852](https://github.com/fursonek/smooth/pull/1852)** — Wrap negative minutes cleanly when formatting clock times.
+- **[#1843](https://github.com/fursonek/smooth/pull/1843)** — Keep bracketed text before markdown links in release notes.
+- **[#1801](https://github.com/fursonek/smooth/pull/1801)** — Decode monochrome `HICON`s and guard shrink on empty images.
+- **[#1761](https://github.com/fursonek/smooth/pull/1761)** — Close registry key when airplane mode watcher exits.
+- **[#1747](https://github.com/fursonek/smooth/pull/1747)** — Close event and registry handles when privacy watcher exits.
+- **[#1732](https://github.com/fursonek/smooth/pull/1732)** — Close registry key and event handles when wallpaper watcher exits.
+- **[#1700](https://github.com/fursonek/smooth/pull/1700)** — Check `SetMonitorBrightness` result on uncached DDC/CI path.
 
-- 🌐 **Software Studio:** [kinetix.software](https://kinetix.software)
-- 📩 **Direct Inquiries:** [pixenox.fx@gmail.com](mailto:pixenox.fx@gmail.com)
-- 💼 **Professional Network:** [Connect on LinkedIn](https://www.linkedin.com/in/nifi-istiak/) for enterprise licensing, technical architecture consulting, or strategic partnerships.
-- ⚡ **Turnkey Production Sprints:** Available for fixed-price $1,000 – $5,000 digital architecture and visual identity sprints.
+<br>
 
-© 2026 Istiak Ahamed. Engineering built for production scale.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-stack-light.svg">
+  <img alt="04 Tech Stack — Languages, frameworks, systems APIs, and infrastructure" src="./assets/sec-stack-dark.svg" width="100%">
+</picture>
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Systems & Desktop** | Rust, Win32 API, DirectComposition, DDC/CI, Tauri v2, Electron, Lua |
+| **Web & Frontend** | TypeScript, JavaScript, Astro, Tailwind CSS, Semantic HTML5, GSAP, Lenis |
+| **Backend & Data** | Python, Pydantic, PHP, WordPress Internals, Strapi, SQLite, PostgreSQL, Supabase, REST APIs |
+| **AI & Agent Tooling** | LLM Gateways, MCP (Model Context Protocol), A2A, Gemini API, Tool-Calling Loops |
+| **Infrastructure & SEO** | Cloudflare Workers, Vercel Edge, GitHub Actions, Linux, Technical SEO, Schema.org JSON-LD, IndexNow |
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-connect-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-connect-light.svg">
+  <img alt="05 Connect — Website, Kinetix Software, LinkedIn, and email" src="./assets/sec-connect-dark.svg" width="100%">
+</picture>
+
+Interested in collaborating on **Rust/Windows open source**, **local-first AI tools**, or **high-performance web architecture**?
+
+- **Website & Essays:** [istiakahamed.com](https://istiakahamed.com)
+- **Software Studio:** [kinetix.software](https://kinetix.software)
+- **LinkedIn:** [linkedin.com/in/nifi-istiak](https://www.linkedin.com/in/nifi-istiak/)
+- **Direct Email:** [istiak.borsho@gmail.com](mailto:istiak.borsho@gmail.com)
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+  <img alt="Istiak Ahamed — Quality over quantity" src="./assets/footer-dark.svg" width="100%">
+</picture>
