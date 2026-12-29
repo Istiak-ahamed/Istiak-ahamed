@@ -45,7 +45,7 @@ I am a technical founder and software engineer focused on fast, lean, local-firs
 | **[glassalt](https://github.com/Istiak-ahamed/glassalt)** | Tiny (~0.35 MB), sub-millisecond macOS-style Liquid Glass `Alt+Tab` window switcher for Windows 11 | Rust, Win32, DirectComposition |
 | **[CinnabarGate](https://github.com/Istiak-ahamed/CinnabarGate)** | Local-first OpenAI & Anthropic LLM gateway with 104 providers, smart routing, failover, AES-256-GCM key vault, SQLite analytics, Electron app, CLI & SDK | TypeScript, Electron, SQLite |
 | **[Cinnabar](https://github.com/Istiak-ahamed/Cinnabar)** | Free, local-first, zero-AI novel writing and worldbuilding app ([live site](https://cinnabar.istiakahamed.com)) | TypeScript, Tauri v2, Markdown |
-| **[awesome-agentic-stack](https://github.com/Istiak-ahamed/awesome-agentic-stack)** | Curated, auto-validated directory of MCP servers, A2A tools, AI agent frameworks, free LLM APIs, eval harnesses, and agent security ([browse directory](https://istiak-ahamed.github.io/awesome-agentic-stack/)) | Python, GitHub Pages |
+| **[awesome-agentic-stack](https://github.com/Istiak-ahamed/awesome-agentic-stack)** | Curated, auto-validated directory of 939 MCP servers, A2A tools, AI agent frameworks, free LLM APIs, eval harnesses, and agent security ([browse directory](https://istiakborsho.me/agentic-stack/)) | Python, Astro, Cloudflare |
 
 ### Web Platforms & Open-Source Utilities
 
