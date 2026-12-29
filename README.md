@@ -40,6 +40,11 @@ I am a technical founder and software engineer focused on fast, lean, local-firs
 
 ### Systems, Desktop & AI Infrastructure
 
+| <a href="https://github.com/Istiak-ahamed/Cinnabar"><img src="./assets/preview-cinnabar.webp" width="100%" alt="Cinnabar Studio — force-directed lore graph and dark editorial workspace" /></a> | <a href="https://github.com/Istiak-ahamed/CinnabarGate"><img src="./assets/preview-cinnabargate.webp" width="100%" alt="CinnabarGate — local-first OpenAI and Anthropic LLM gateway command deck" /></a> | <a href="https://github.com/Istiak-ahamed/glassalt"><img src="./assets/preview-glassalt.webp" width="100%" alt="glassalt — dark Liquid Glass Alt+Tab switcher and settings panel for Windows 11" /></a> |
+| :---: | :---: | :---: |
+| **[Cinnabar](https://github.com/Istiak-ahamed/Cinnabar)** | **[CinnabarGate](https://github.com/Istiak-ahamed/CinnabarGate)** | **[glassalt](https://github.com/Istiak-ahamed/glassalt)** |
+| Local-first writing studio | Local-first LLM gateway | Rust Liquid Glass Alt+Tab |
+
 | Project | What It Is | Stack |
 | :--- | :--- | :--- |
 | **[glassalt](https://github.com/Istiak-ahamed/glassalt)** | Tiny (~0.35 MB), sub-millisecond macOS-style Liquid Glass `Alt+Tab` window switcher for Windows 11 | Rust, Win32, DirectComposition |
@@ -53,7 +58,7 @@ I am a technical founder and software engineer focused on fast, lean, local-firs
 | :--- | :--- | :--- |
 | **[Kinetix Software](https://github.com/Istiak-ahamed/kinetix-software-site)** | Official static homepage and documentation hub for [kinetix.software](https://kinetix.software) | Astro, Vercel Edge |
 | **[istiakahamed.com](https://github.com/Istiak-ahamed/istiakahamed.com)** | Personal portfolio, technical essays, and headless Cockpit v2 publishing platform ([live site](https://istiakahamed.com)) | Astro 5, GSAP, Cloudflare Workers, PHP |
-| **[Arcane TopUp](https://github.com/Istiak-ahamed/ARCANETOPUP)** | Digital asset storefront and storefront frontend ([live site](https://arcanetopup.com)) | Astro, E-commerce |
+| **[Arcane TopUp](https://github.com/Istiak-ahamed/ARCANETOPUP)** | Digital asset storefront built on Astro. ([live site](https://arcanetopup.com)) | Astro, E-commerce |
 | **[obs-lua-broadcast-kit](https://github.com/Istiak-ahamed/obs-lua-broadcast-kit)** | Lightweight Lua scripting toolkit for live OBS broadcast workflows | Lua, OBS |
 | **Plugin & UI Toolkit** | [`astro-cite-box`](https://github.com/Istiak-ahamed/astro-cite-box) · [`obsidian-glass-tokens`](https://github.com/Istiak-ahamed/obsidian-glass-tokens) · [`strapi-plugin-indexnow`](https://github.com/Istiak-ahamed/strapi-plugin-indexnow) · [`ai-helper-that-uses-tools`](https://github.com/Istiak-ahamed/ai-helper-that-uses-tools) | Astro, CSS, JavaScript, Python |
 
@@ -75,13 +80,22 @@ Active contributor to **[fursonek/smooth](https://github.com/fursonek/smooth)** 
 
 ### Active Open Pull Requests
 
-- **[#1852](https://github.com/fursonek/smooth/pull/1852)** — Wrap negative minutes cleanly when formatting clock times.
-- **[#1843](https://github.com/fursonek/smooth/pull/1843)** — Keep bracketed text before markdown links in release notes.
-- **[#1801](https://github.com/fursonek/smooth/pull/1801)** — Decode monochrome `HICON`s and guard shrink on empty images.
-- **[#1761](https://github.com/fursonek/smooth/pull/1761)** — Close registry key when airplane mode watcher exits.
-- **[#1747](https://github.com/fursonek/smooth/pull/1747)** — Close event and registry handles when privacy watcher exits.
-- **[#1732](https://github.com/fursonek/smooth/pull/1732)** — Close registry key and event handles when wallpaper watcher exits.
-- **[#1700](https://github.com/fursonek/smooth/pull/1700)** — Check `SetMonitorBrightness` result on uncached DDC/CI path.
+<!-- PR_START -->
+- **[#1952](https://github.com/fursonek/smooth/pull/1952)** — test(core): add boundary tests for feeds, edit, codes, and qr
+- **[#1939](https://github.com/fursonek/smooth/pull/1939)** — feat(meters): add opt-in sustained-threshold alert visibility for Memory (#1780)
+- **[#1919](https://github.com/fursonek/smooth/pull/1919)** — feat(calendars): add revised Bengali (Bangla Academy) calendar
+- **[#1908](https://github.com/fursonek/smooth/pull/1908)** — Wait on exit/kill and restore executable if handover rollback fails
+- **[#1904](https://github.com/fursonek/smooth/pull/1904)** — Check pointer and DataLength before reading PBT_POWERSETTINGCHANGE
+- **[#1887](https://github.com/fursonek/smooth/pull/1887)** — Balance COM init and check GetDC/GetPixel failures in colour picker
+- **[#1870](https://github.com/fursonek/smooth/pull/1870)** — Recover graphics device when Direct2D returns D2DERR_RECREATE_TARGET
+- **[#1852](https://github.com/fursonek/smooth/pull/1852)** — Wrap negative minutes cleanly when formatting clock times
+- **[#1843](https://github.com/fursonek/smooth/pull/1843)** — Keep bracketed text before markdown links in release notes
+- **[#1801](https://github.com/fursonek/smooth/pull/1801)** — Decode monochrome HICONs and guard shrink on empty images
+- **[#1761](https://github.com/fursonek/smooth/pull/1761)** — Close registry key when airplane mode watcher exits
+- **[#1747](https://github.com/fursonek/smooth/pull/1747)** — Close event and registry handles when privacy watcher exits
+- **[#1732](https://github.com/fursonek/smooth/pull/1732)** — Close registry key and event handles when wallpaper watcher exits
+- **[#1700](https://github.com/fursonek/smooth/pull/1700)** — Check SetMonitorBrightness result on uncached DDC/CI path
+<!-- PR_END -->
 
 <br>
 
