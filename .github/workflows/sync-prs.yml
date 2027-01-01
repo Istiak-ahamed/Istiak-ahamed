@@ -1,4 +1,4 @@
-name: Sync Open PRs
+name: Sync Open Source PRs
 
 on:
   schedule:
@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Update active open PRs in README.md
+      - name: Update open-source PRs in README.md
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/sync_prs.py
@@ -34,5 +34,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git commit -m "chore: sync active open PRs"
+          git commit -m "chore: sync open-source PRs"
           git push
