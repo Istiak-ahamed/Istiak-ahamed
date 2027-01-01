@@ -87,6 +87,7 @@ Active open-source contributor across projects including **[fursonek/smooth](htt
 ### Active Open Pull Requests
 
 <!-- PR_START -->
+- **[xtarwall/xwatch#94](https://github.com/xtarwall/xwatch/pull/94)** — Fix HCL multiline for, literal 'for' lists, and numeric protocol = -1
 - **[xtarwall/xwatch#84](https://github.com/xtarwall/xwatch/pull/84)** — Include invalid ledger state in scan --json exitCode
 - **[bhaweshtibrewal/frontier-mode#2](https://github.com/bhaweshtibrewal/frontier-mode/pull/2)** — Add Antigravity (agy) native plugin manifest and hook adapter
 - **[fursonek/smooth#1952](https://github.com/fursonek/smooth/pull/1952)** — test(core): add boundary tests for feeds, edit, codes, and qr
