@@ -70,7 +70,7 @@ I am a technical founder and software engineer focused on fast, lean, local-firs
   <img alt="03 Open Source — Rust and Windows 11 pull requests and community contributions" src="./assets/sec-opensource-dark.svg" width="100%">
 </picture>
 
-Active open-source contributor across projects including **[fursonek/smooth](https://github.com/fursonek/smooth)** (Rust/Win32 Windows 11 shell utilities), **[xtarwall/xwatch](https://github.com/xtarwall/xwatch)** (open-source app security CLI & MCP server), and **[bhaweshtibrewal/frontier-mode](https://github.com/bhaweshtibrewal/frontier-mode)** — focusing on Windows compatibility, handle hygiene, crash/unwind safety, and correctness fixes.
+Active open-source contributor — **#8 contributor to [fursonek/smooth](https://github.com/fursonek/smooth/graphs/contributors)** (`14 commits` · Rust / Win32 / Direct2D; downstream credit in [123gg456atonix/smooth#33](https://github.com/123gg456atonix/smooth/pull/33)), plus **[xtarwall/xwatch](https://github.com/xtarwall/xwatch)** (security CLI & MCP server) and **[bhaweshtibrewal/frontier-mode](https://github.com/bhaweshtibrewal/frontier-mode)** — focusing on Windows compatibility, handle hygiene, crash/unwind safety, and correctness fixes.
 
 ### Merged & Accepted into `main`
 
